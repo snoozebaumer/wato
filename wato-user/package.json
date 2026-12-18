@@ -23,7 +23,7 @@
   },
   "homepage": "https://github.com/snoozebaumer/wato-user#readme",
   "dependencies": {
-    "body-parser": "^1.20.2",
+    "body-parser": "^2.4.0",
     "dotenv": "^16.4.4",
     "express": "^5.3.0",
     "mongodb": "^7.10.1",
