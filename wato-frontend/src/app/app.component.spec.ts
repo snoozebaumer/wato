@@ -1,11 +1,14 @@
 import { TestBed } from '@angular/core/testing';
 import { RouterTestingModule } from '@angular/router/testing';
 import { AppComponent } from './app.component';
-import {TranslateModule, TranslateService} from "@ngx-translate/core";
+import { TranslateService } from '@ngx-translate/core';
 import {ChallengeCreationComponent} from "./components/challenge-creation/challenge-creation.component";
 import {Pipe, PipeTransform} from "@angular/core";
 
-@Pipe({name: 'translate'})
+@Pipe({
+    name: 'translate',
+    standalone: false
+})
 class TranslatePipeMock implements PipeTransform {
   transform(value: string): string {
     console.log(value);
@@ -19,14 +22,12 @@ describe('AppComponent', () => {
       providers: [{
         provide: TranslateService,
         useValue: {
-          setDefaultLang: () => {},
           use: () => {},
         }
       }
       ],
       imports: [
-        RouterTestingModule,
-        TranslateModule.forRoot()
+        RouterTestingModule
       ],
       declarations: [
         AppComponent,

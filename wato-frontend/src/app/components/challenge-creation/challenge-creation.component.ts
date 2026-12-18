@@ -1,10 +1,12 @@
-import {Component} from '@angular/core';
+import {Component, ChangeDetectionStrategy} from '@angular/core';
 import {ChallengeService} from "../../services/challenge.service";
 import {Router} from "@angular/router";
 import {UserService} from '../../services/user.service';
 @Component({
-  selector: 'create-challenge',
-  templateUrl: './challenge-creation.component.html'
+    selector: 'create-challenge',
+    templateUrl: './challenge-creation.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class ChallengeCreationComponent {
   formError?: string;

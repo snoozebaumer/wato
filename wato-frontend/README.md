@@ -1,5 +1,5 @@
 # wato-frontend
-Frontend Repo for "What are the Odds" using Angular 17.
+Frontend Repo for "What are the Odds" using Angular 22.
 
 ## Setup
 Run `npm install` after cloning the project to install the necessary packages.
@@ -10,4 +10,4 @@ Run `npm start` for a dev server. Navigate to `http://localhost:4200/`. The appl
 
 ### Build
 
-Run `npm build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Run `npm run build` to build the project. The build artifacts will be stored in the `dist/` directory.

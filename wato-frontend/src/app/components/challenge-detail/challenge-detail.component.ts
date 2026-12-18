@@ -1,4 +1,4 @@
-import {Component} from '@angular/core';
+import {Component, ChangeDetectionStrategy} from '@angular/core';
 import {ActivatedRoute, Router} from '@angular/router';
 import {Challenge} from '../../models/challenge';
 import {ChallengeService} from '../../services/challenge.service';
@@ -6,9 +6,11 @@ import {ChallengeStatus} from '../../models/challenge-status';
 import {UserService} from '../../services/user.service';
 
 @Component({
-  selector: 'app-challenge-detail',
-  templateUrl: './challenge-detail.component.html',
-  styleUrl: './challenge-detail.component.css'
+    selector: 'app-challenge-detail',
+    templateUrl: './challenge-detail.component.html',
+    styleUrl: './challenge-detail.component.css',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class ChallengeDetailComponent {
   challenge: Challenge = new Challenge('', '', '', '');
