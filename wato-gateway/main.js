@@ -154,7 +154,7 @@ async function getUserName(userId) {
     try {
         const response = await axios.get(process.env.USER_SERVICE_ADDR + '/' + userId);
         return response.data.name;
-    } catch (error) {
+    } catch {
         return 'Unknown';
     }
 }
